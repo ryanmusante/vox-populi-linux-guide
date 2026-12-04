@@ -2,7 +2,7 @@
 
 **Civilization V + Vox Populi via Steam and Proton**
 
-Revision 11.10.0 · 2026-11-26 · Vox Populi 5.5.0 (beta) · Protontricks 1.14.1-1 · Proton 11.0 · CachyOS with native Steam; other distributions in §3.
+Revision 11.11.0 · 2026-12-03 · Vox Populi 5.5.0 (beta) · Protontricks 1.14.1-1 · Proton 11.0 · CachyOS with native Steam; other distributions in §3.
 
 No terminal is needed on CachyOS: the work happens in Steam, your package manager (Shelly, or Octopi on systems installed before the April 2026 ISO), the Protontricks and Winetricks windows, the installer's wizard, your file manager and a text editor.
 
@@ -640,11 +640,11 @@ What each operation touches:
 
 ## 14. Alternative installer
 
-[github.com/Alpakinator/civ5vp-installer](https://github.com/Alpakinator/civ5vp-installer) is a single-file native Linux binary that installs VP without Protontricks — a fallback if the Inno wizard misbehaves, newer and less tested than the Protontricks route. It finds the Civ V folders itself and has a modpack mode; its **Uninstall** button restores an unmodded game.
+[github.com/Alpakinator/civ5vp-installer](https://github.com/Alpakinator/civ5vp-installer) is a single-file native Linux binary, named Vox Populi Launcher since 1.1.0, that installs VP without Protontricks — a fallback if the Inno wizard misbehaves, newer and less tested than the Protontricks route. It finds the Civ V folders itself and has a modpack mode; its **Uninstall** button restores an unmodded game.
 
 ```
-civ5vp-installer-linux-x86_64 (v0.1.11, 2026-11-19) — 49,992,808 bytes
-sha256  d4ea2f2b20ed84afe17717b57e56e32f8d3cc9a711997ad8700e3d8c6694ae1c
+civ5vp-installer-linux-x86_64 (v1.1.0, 2026-12-02) — 31,447,840 bytes
+sha256  de9b4e63cdd23300e9b4e9688e50b11789c1bf2bc1a95858d0db23f854e41dcf
 ```
 
 Verify the digest as in Step 5, mark the file executable (Dolphin: **Properties → Permissions → Is executable**) and open it.
