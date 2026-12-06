@@ -1,5 +1,45 @@
 # Changelog
 
+## Illustrated field guide — 2026-12-06
+
+The 18-page edition follows the 12-page Compact guide. The revision restores the historical navy-and-gold cover, the original hex artwork and the Poppins/Carlito typography. Earlier entries below describe their respective editions.
+
+| Audit finding | Change in the illustrated guide | PDF pages |
+|---|---|---:|
+| The compact pages lost the original setup and loading diagrams. | Restored the folder tree and redraws of the install, selection, validation, solo/pack, rollback and crash routes. | 2, 5, 7–9, 12–13, 15 |
+| An archived version plot mixed package observations with installation advice. | Reproduced four recorded version labels as ordered categories, accounted for both unnumbered rows, and dated the reference line. Current parser-fix guidance is separately sourced. | 6 |
+| Free-address-space figures appeared in historical prose. | Graphed the community tester’s two measurements with a zero baseline, identified the save, platform and configuration, and linked the original report. | 10 |
+| Readers needed space for lookup and note-taking. | Restored thirteen tables and a campaign sheet with eight writable rows. Each diagram has a caption, a bookmark and an accessible text equivalent. | 3–18 |
+| Several archived PDFs shared edition names while differing at the byte level. | Compared revisions by PDF digest. The inventory covers 36 public revisions and eight additional exports. The edition comparison traces original subjects to their new pages. | Supporting files |
+
+The inherited installer-asset verification, tagged-source DLC checks, backup guidance and fish examples were retained. The final archive contains one PDF, its editable HTML and ten separate SVG figures. [Edition comparison](EDITION-COMPARISON.md) · [Edition inventory](edition-inventory.csv) · [Rebuild and verification](README.md)
+
+## Compact edition — 2026-12-06
+
+Based on the supplied revision 12.3.0. The revised guide has 12 pages. The 14-page reduction comes from replacing repeated workflow panels and historical lists with a single route, component checks and a symptom table. Main prose is 11 pt and table body text is 10.35 pt.
+
+### Audit findings and fixes
+
+| Finding in the supplied edition | Applied change | PDF pages |
+|---|---|---:|
+| The latest download, the beta channel and save compatibility were easy to conflate. | Made 5.4.8 stable the default for a first campaign. Added exact 5.4.8 and 5.5.0 asset hashes and the beta's new-campaign requirement. | 1–2 |
+| Backup lists could omit modded campaigns and persistent mod state. | Back up the whole active profile, including ModdedSaves, Saves and ModUserData. Locate a known save in the backup and prove a reload on the matching setup. | 2, 5, 8 |
+| A drive letter could pass the quick check even when the wrong Steam tree was selected. | Compare both full wizard destinations with Steam and the active profile. Added a real secondary-library example and labeled S:/Z: checks. | 3–5, 11 |
+| Broad DLC advice and mismatched UI checks obscured why different setups succeeded. | Named all ten checked folders. Mapped CP, full VP, EUI, 43-civ variants, optional Squads and Maker to their components and file markers. | 3, 5 |
+| A community-reported runtime/font recipe, third-party DLL workaround, legacy performance values and old add-on listings distracted from the first launch. | Replaced blanket prescriptions with a stock Proton baseline, supported packages, release-specific add-on checks and reversible experiments. Linked the actual scope of the November 2026 game hotfix. | 3, 6, 9 |
+| Broad cleanup advice could remove ModUserData or mix old and new DLC assets. | Scoped cache handling, documented exact installer effects, and added pack staging, map backups, per-player checks and switch-back instructions. | 6–9 |
+| Recovery and bug reporting were scattered. | Added symptom-first triage, scoped logging, distinct save paths, release-specific crash evidence and a printable campaign record. | 8–12 |
+| The print source was missing and the attached ZIP contained macOS packaging metadata. | Included self-contained HTML/CSS and a deterministic PDF builder. Packaged six named files and preserved the original MIT license and historical entries below. | Package |
+
+### Release checks
+
+- Rendered all 12 US Letter pages in MuPDF and Poppler at 144 dpi. Checked typography, spacing, text bounds, searchable code, folios and printed destinations.
+- Verified 15 bookmarks, 37 internal link annotations, 56 external link annotations and 26 distinct external URLs. PDF language is en-US. All fonts are embedded.
+- Passed veraPDF 1.30.4's PDF/UA-1 profile with 106 passing rules and zero failing rules. Verified 67 unique table-header IDs and every data-cell reference. Assistive-technology testing remains open.
+- Ran the PDF-extracted fish checks on nine fixture layouts, including a path with spaces, a custom prefix, redirected Documents, a missing DLC and a misleading Steam tree. The launcher was exercised through a stand-in. The game and installers were not run.
+- Computed SHA-256 for both VP installers and both Linux launcher v1.1.0 assets. Each matched its published size and digest. The README records the measured values.
+- Rebuilt from the supplied HTML and build script, verified the packaged PDF digest, and tested the ZIP from a clean extraction.
+
 ## 12.3.0 — 2026-12-06
 
 ### Changed
