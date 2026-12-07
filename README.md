@@ -2,9 +2,9 @@
 
 **Illustrated field guide · 18 US Letter pages · December 6, 2026**
 
-[Open the illustrated PDF](vox-populi-cachyos.pdf) · [Read the HTML edition](vox-populi-cachyos.html) · [Compare editions and find restored material](EDITION-COMPARISON.md)
+[Open the illustrated PDF](vox-populi-cachyos.pdf) · [Compare editions](EDITION-COMPARISON.md) · [Read the changelog](CHANGELOG.md)
 
-The PDF covers installation through Steam and Proton, verification, modpacks, maintenance and recovery. Extract the ZIP before opening the editable HTML so it can find its local figures and fonts.
+The PDF covers installation through Steam and Proton, verification, modpacks, maintenance and recovery.
 
 | Reader’s task | PDF pages |
 |---|---:|
@@ -16,9 +16,9 @@ The PDF covers installation through Steam and Proton, verification, modpacks, ma
 
 ## Figures and edition history
 
-The [ten numbered SVGs](figures/) include eight diagrams and two graphs. Page 6 redraws the original Protontricks distribution plot using the exact recorded versions. Page 10 visualizes a single tester’s report from the earlier text. Its two measurements apply to one save and configuration. The independent edition comparison includes original page references and an [inventory of 44 distinct PDFs](edition-inventory.csv).
+The PDF contains eight diagrams and two graphs. Page 6 redraws the historical Protontricks distribution plot. Page 10 charts two measurements from one reported save and configuration. The edition comparison maps earlier procedures to the new page numbers and records the 44 PDFs reviewed. [Edition comparison](EDITION-COMPARISON.md)
 
-The cover uses the historical hex artwork, Poppins headings, Carlito body text and the earlier navy-and-gold palette. The two OFL notices accompany the bundled fonts. The original [guide license](LICENSE) applies to the guide and its illustrations. [Poppins license](fonts/LICENSE-poppins.txt) · [Carlito license](fonts/LICENSE-carlito.txt)
+The navy-and-gold cover uses the original hex artwork. Poppins headings and Carlito body text match the earlier illustrated editions. [Guide license](LICENSE) · [Poppins font license](https://github.com/google/fonts/blob/main/ofl/poppins/OFL.txt) · [Carlito font license](https://github.com/google/fonts/blob/main/ofl/carlito/OFL.txt)
 
 ## Release choice
 
@@ -60,35 +60,23 @@ PROTON_SET_GAME_DRIVE=1 %command%
 | `civ5vp-installer-linux-x86_64.tar.gz` | 14,499,103 | `88a6c4e6b410b1d575e4f7747e83ead3ce1471f275af4eb72b59ad9908477238` |
 
 
-## Verify the release files
+## Verify the PDF
 
-From the extracted guide folder, use the following commands in fish. The manifest covers every delivered file except itself.
+Run these commands from the folder containing the guide.
 
 ```fish
-sha256sum --check SHA256SUMS
+printf '%s  %s\n' '0ee905143e5d86803141968e434655e2eff14bcf978160bd2ca1cf54cea9d5a6' 'vox-populi-cachyos.pdf' | sha256sum --check
 pdfinfo vox-populi-cachyos.pdf | rg '^(Tagged|Pages|Page size):'
 ```
 
-Expected PDF properties follow. Spacing varies by Poppler release.
+Expected output on Linux follows. Spacing varies with the Poppler release.
 
 ```text
+vox-populi-cachyos.pdf: OK
 Tagged: yes
 Pages: 18
 Page size: 612 x 792 pts (letter)
 ```
-
-The archive PDF’s SHA-256 is `0ee905143e5d86803141968e434655e2eff14bcf978160bd2ca1cf54cea9d5a6`.
-
-## Rebuild the PDF
-
-Use the included [HTML](vox-populi-cachyos.html), [artwork](art/), [figures](figures/), [fonts](fonts/) and [builder](build_pdf.py) together. This build used Python 3.12.16, WeasyPrint 68.0, pydyf 0.13.0, fontTools 4.69.1 and Pango 1.56.3. The diagrams use Noto Sans and bold. The code examples use DejaVu Sans Mono. Keep these installed when rebuilding. Rendered output may differ with another font or library version. [WeasyPrint installation](https://doc.courtbouillon.org/weasyprint/v68.0/first_steps.html)
-
-```fish
-env PYTHONHASHSEED=0 SOURCE_DATE_EPOCH=1796599343 python build_pdf.py --output rebuilt.pdf
-cmp vox-populi-cachyos.pdf rebuilt.pdf
-```
-
-A successful comparison is silent. The archive was extracted and rebuilt in the documented environment.
 
 ## Verification scope
 

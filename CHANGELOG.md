@@ -10,9 +10,9 @@ The 18-page edition follows the 12-page Compact guide. The revision restores the
 | An archived version plot mixed package observations with installation advice. | Reproduced four recorded version labels as ordered categories, accounted for both unnumbered rows, and dated the reference line. Current parser-fix guidance is separately sourced. | 6 |
 | Free-address-space figures appeared in historical prose. | Graphed the community tester’s two measurements with a zero baseline, identified the save, platform and configuration, and linked the original report. | 10 |
 | Readers needed space for lookup and note-taking. | Restored thirteen tables and a campaign sheet with eight writable rows. Each diagram has a caption, a bookmark and an accessible text equivalent. | 3–18 |
-| Several archived PDFs shared edition names while differing at the byte level. | Compared revisions by PDF digest. The inventory covers 36 public revisions and eight additional exports. The edition comparison traces original subjects to their new pages. | Supporting files |
+| Several archived PDFs shared edition names while differing at the byte level. | Compared revisions by PDF digest. The edition comparison records 36 public revisions and eight additional exports, with page references for the restored subjects. | Supporting files |
 
-The inherited installer-asset verification, tagged-source DLC checks, backup guidance and fish examples were retained. The final archive contains one PDF, its editable HTML and ten separate SVG figures. [Edition comparison](EDITION-COMPARISON.md) · [Edition inventory](edition-inventory.csv) · [Rebuild and verification](README.md)
+The GitHub package contains the illustrated PDF, README, changelog, MIT license and edition comparison at its root. The PDF includes all ten vector figures. The README gives its SHA-256, and the edition comparison includes the historical PDF inventory. [Edition comparison](EDITION-COMPARISON.md) · [PDF verification](README.md#verify-the-pdf)
 
 ## Compact edition — 2026-12-06
 
