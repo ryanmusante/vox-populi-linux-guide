@@ -2,9 +2,9 @@
 
 The 18-page edition brings back the navy-and-gold cover, Poppins headings and Carlito body text from Ryan Musante’s illustrated guide. The directory tree, setup choices, loading routes and package-version plot have been redrawn with text explanations. On page 12 the two loading routes show both where the files belong and which menu starts the game.
 
-The comparison covered 36 distinct PDFs in the author’s public history, from revision 8.0 through 12.3.0, plus the separately archived 12.0–12.2, Compact and Essential editions. The 17-page 11.11.0 used six figures. The 26-page 12.3.0 used nine workflow panels. The 12-page Compact edition kept the checks and tables. The five-page Essential guide, revision 13.0.0, put installation on its first three pages and shared the last two between maintenance and diagnostics. [Public PDF history at revision 12.3.0](https://github.com/ryanmusante/vox-populi-linux-guide/commits/230dcd5bbde11d6e4ee90b6f2bf665cda00ea124/vox-populi-cachyos.pdf)
+The comparison covered 36 distinct PDFs in the author’s public history, from revision 8.0 through 12.3.0, plus the separately archived 12.0–12.2, Compact and Essential editions. The 17-page 11.11.0 used six figures. The 26-page 12.3.0 used nine workflow panels. Compact and Essential were separate condensations of 12.3.0. The 12-page Compact edition kept the checks and tables and became the basis for this illustrated edition. The five-page Essential guide, revision 13.0.0, devoted its first three pages to installation and its last two to maintenance and diagnostics. [Public PDF history at revision 12.3.0](https://github.com/ryanmusante/vox-populi-linux-guide/commits/230dcd5bbde11d6e4ee90b6f2bf665cda00ea124/vox-populi-cachyos.pdf)
 
-The audit identified 44 distinct PDF files by SHA-256. The original 12.0 HTML supplied the cover’s hex artwork. [Audited PDF files](#audited-pdf-files)
+The audit identified 44 distinct PDF files by SHA-256. The original 12.0 HTML supplied the cover’s hex artwork. The changelog records the changes in both condensed editions. [Release notes](CHANGELOG.md) · [Audited PDF files](#audited-pdf-files)
 
 ## Where to find a procedure
 
