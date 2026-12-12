@@ -1,12 +1,86 @@
-# Edition comparison for 12 December 2026
+# Edition comparison
 
-See [the 26-page edition map](audit/Revision-12.3.0.csv), [the four-page review](audit/Review.pdf), [page crosswalk](audit/Edition-crosswalk.csv) and [47-file inventory](audit/Historical-PDFs.csv). The available history contains 46 distinct earlier files plus the supplied illustrated guide. All 44 original file records matched their digests, lengths in pages and numbered figure counts.
+[Open the 25-page guide](vox-populi-linux.pdf) · [Archive contents](README.md#archive-contents) · [Changelog](CHANGELOG.md)
 
-The remainder of this document is the comparison from 6 December. Its “Illustrated” page numbers refer to the supplied 18-page PDF. Use the crosswalk for the new edition.
+The 12 December 2026 guide brings back distribution setup, graphics recovery, mod conflicts, add-on versions and crash workarounds. The earlier worksheet has been replaced by technical guidance. The archive contains one PDF. Earlier editions appear here as historical references.
+
+## Finding a procedure in the current guide
+
+The maps below refer to PDF page numbers. Each row shows where to find a topic after the changes in layout and order.
+
+<details>
+<summary>From revision 12.3.0 (26 pages) to the current guide (25 pages)</summary>
+
+| 12.3.0 page | Topic | Current pages | What changed |
+| --- | --- | --- | --- |
+| 1 | Cover and scope | 1–3 | Update the release and date. Keep the independent byline and the Windows-on-Linux scope. |
+| 2 | Contents and navigation | 2 | Replace dot leaders with 23 linked subjects in six groups and a route for returning players. |
+| 3 | Windows DLL and installer | 5–6, 9–10, 19 | Keep the reason for Proton and two paths. Correct the claim that setup only prefills a copy inside the prefix. |
+| 4 | Installation checklist | 2–3, 5–11 | Distribute checks across steps. Keep runtime and font checks optional. Add an actual save reload. |
+| 5 | Requirements and paths | 3–7, 24–25 | Keep DLC, English baseline, packaging, paths and conflicts. Check real disk space instead of relying on an old estimate. Protect mod data. |
+| 6 | Other distributions | 4, 6–7, 25 | Restore all six systems and version history. Keep the secondary library example and explain that Steam can put the prefix elsewhere. |
+| 7 | Multiarch and first launch | 4–7 | Restore APT architectures, repositories, graphics libraries and the Flatpak route. Separate a standalone runtime from Proton. |
+| 8 | Game drive, DLC and Winetricks | 5–8, 24–25 | Keep drive detection and ten DLC names. Restore both menu routes with backup and reversal. No universal runtime requirement established. |
+| 9 | Verify and launch | 3, 5, 9–10 | Keep 5.5.0 hash, GUI launch and installer steps. Add 5.5.1. Replace the beta-era recommendation. |
+| 10 | Wizard path and variant table | 6, 9–10, 19 | Combine 43 Civ variants with the three base rows. Show both S drive mappings and a complete secondary Z example. |
+| 11 | First play and folder checks | 9–11, 20, 24 | Verify descriptors, DLL, UI and wizard audio. Keep NEXT, clickable Single Player and reload. Avoid a fixed time promise. |
+| 12 | Autosaves and late crashes | 11–12, 17, 21–22 | Keep both retention settings and the two memory readings. Replace the unauthenticated loose DLL procedure with a reversible launcher trial. |
+| 13 | Performance and threading | 12–13, 16, 21 | Restore the original-thread-value check and CPU-affinity example with limits. Use controlled tests. Avoid arbitrary thread counts. |
+| 14 | Graphics and option keys | 13–14 | Restore all nine video setting groups, the windowed example and gray-tile test. Omit universal presets and an unverified minimum window height. |
+| 15 | CP options and blocked mods | 14–15 | Restore Class 3 overhead and all 23 block rules. Check by ID. Protect ModUserData and use a backup instead of a blanket deletion. |
+| 16 | Add-on catalog | 14–16 | Restore eight names, authors and versions. Distinguish unnumbered original entries from later identified builds. Call out the More Wonders incompatibility. |
+| 17 | Multiplayer installation | 17, 23 | Keep shared and self-built pack names distinct. Preserve matching UI, map scripts, Maker logs, clean cache and the main-menu route. |
+| 18 | Desync and update | 17–18, 22 | Keep shared file and hash comparisons, autosaves and a clean reinstall. Explain the Force Resync update for the November hotfix and preserve desync evidence. |
+| 19 | Removal and fallback | 10, 17–19, 23 | Identify added files at the point of use. Preserve mod data. Separate wizard, launcher and packed-game removal. |
+| 20 | Operation matrix and installation errors | 7, 18–20 | Distinguish game and prefix changes. Keep mount, parser, permissions and compatibility checks. Omit a dated Steam path anecdote. |
+| 21 | Symptom list | 8, 10–15, 17, 20–22 | Split installation, component, pack, graphics, early-exit and address-space checks. Reinstall without EUI for a controlled test. |
+| 22 | Alternative launcher and reports | 21–23 | Keep both v1.1.0 digests. Add v2.1.3, differing installed files, exact bug-form keys and a separate crash-class test. |
+| 23 | Report limits and path setup | 2, 6, 21–25 | Keep evidence limits, private-data review, prior turn and missing dump guidance. Combine path setup and the file scan. |
+| 24 | Fish checks and recovery | 3, 5–6, 18–19, 24 | Consolidate the checks into one block. Keep real file tests, drive mappings, rollback order and a digest for the chosen installer. |
+| 25 | Worksheet and terms | 3, 5, 11, 17–18, 21, 25 | Remove the blank worksheet. Keep campaign-specific information within backup, version, pack and reload instructions. Define terms at use. |
+| 26 | Evidence and source register | 2–25 | Move references beside the procedures. Keep a separate URL register, release asset checks, limitations and history in the audit. |
+
+</details>
+
+<details>
+<summary>From the 6 December illustrated edition (18 pages) to the current guide (25 pages)</summary>
+
+| Earlier page | Topic | Current pages | What changed |
+| --- | --- | --- | --- |
+| 1 | Cover | 1–3, 11, 18 | Retain the byline and visual identity. Update date and stable release. |
+| 2 | Navigation | 2–11, 18 | Rebuild the contents with 23 destinations in six groups. |
+| 3 | Release | 3, 5, 18 | Distinguish the two save transitions. Keep both older digests and add the current release. |
+| 4 | Windows game | 5–7, 17 | Retain the ten DLC folders, DirectX choice, English baseline and first launch. |
+| 5 | Paths | 5, 6, 17, 24–25 | Explain backup before path translation. Include redirects and alternate Steam roots. |
+| 6 | Protontricks | 4, 7, 8, 20 | Separate the historical release families from the V42 fixes. |
+| 7 | Wizard | 6, 9–11, 25 | Update for 5.5.1 discovery. Keep two independent path checks and native and Flatpak routes. |
+| 8 | Components | 10, 24 | Check all six setup variants, descriptor and audio placement against the tagged recipe. |
+| 9 | Reload | 10, 11, 18 | Retain the menu sequence and Worker Planner check. Add missing-save recovery. |
+| 10 | Performance | 3, 11–13, 21–22 | Separate reversible graphics changes from a one-save experiment. Restore settings files, recovery steps and the nine-row video table. |
+| 11 | Extensions | 11, 14–17 | Distinguish add-ons from core XML settings. Restore component block rules, historical versions and newer releases. |
+| 12 | Multiplayer | 14, 17, 19, 22 | Restore map, autosave and log particulars. Separate building and switching back. |
+| 13 | Recovery | 5, 10, 11, 18, 19 | Separate rollback and removal. Limit manual fallback to recorded changes. |
+| 14 | Symptoms | 5, 7–10, 20, 23, 24 | Expand fault checks. Give the launcher a dedicated page. Preserve both legacy Linux assets. |
+| 15 | Crashes | 12, 17, 19–22 | Separate startup, repeatable turn and desync evidence. Add a minimal retest. |
+| 16 | Logs | 22 | Retain seven logging keys and both game and Proton locations. Specify crash folder contents. |
+| 17 | Fish | 5, 6, 10, 11, 24, 25 | Check file types, linked descriptors, missing MODS, audio and tips. Keep override instructions. |
+| 18 | Sources and backup | 2, 3, 5, 7, 14, 18, 22, 25 | Remove the form. Keep essential checks in the procedures and sources beside each topic. |
+
+</details>
+
+## Editions reviewed
+
+The original comparison identified 44 distinct PDF files. The review for the current guide added the illustrated input and two other illustrated exports. Those 47 files span 817 pages. The three additional SHA-256 values below identify the earlier PDFs.
+
+| Earlier file | Pages | SHA-256 |
+| --- | --- | --- |
+| Illustrated alternate 0ee905 | 18 | `0ee905143e5d86803141968e434655e2eff14bcf978160bd2ca1cf54cea9d5a6` |
+| Illustrated input | 18 | `de4ada66416541c0c8f983e4c00b585577d14be6b9490a51e0d28566f6b02928` |
+| Illustrated alternate 0ff167 | 18 | `0ff1674ea47b6f5d6805a66a87b5dc1661a1152c01a97ab64ec178adce8913e8` |
 
 ---
 
-# How the illustrated edition compares
+## Historical comparison from 6 December 2026
 
 The 18-page edition brings back the navy-and-gold cover, Poppins headings and Carlito body text from Ryan Musante’s illustrated guide. The directory tree, setup choices, loading routes and package-version plot have been redrawn with text explanations. On page 12 the two loading routes show both where the files belong and which menu starts the game.
 
@@ -14,9 +88,9 @@ The comparison covered 36 distinct PDFs in the author’s public history, from r
 
 The audit identified 44 distinct PDF files by SHA-256. The original 12.0 HTML supplied the cover’s hex artwork. The changelog records the changes in both condensed editions. [Release notes](CHANGELOG.md) · [Audited PDF files](#audited-pdf-files)
 
-## Where to find a procedure
+### Where to find a procedure in the earlier editions
 
-Numbers are PDF pages. Figure numbers identify the originals in revision 11.11.0.
+The Illustrated column refers to the 18-page edition. Figure numbers identify the originals in revision 11.11.0. Use the page maps above for the current guide.
 
 | Task | Earlier print editions | Compact | Essential 13.0.0 | Illustrated |
 |---|---|---:|---:|---:|
@@ -30,7 +104,7 @@ Numbers are PDF pages. Figure numbers identify the originals in revision 11.11.0
 | Diagnose a failure and capture a report | 9.0.6 pp. 12–14, 11.11.0 fig. 5 p. 10, 12.3.0 pp. 20–23 | 9–10 | 5 | 14–16 |
 | Check paths in fish and record the working setup | 8.0 pp. 11–12, 10.9.3 p. 19, 12.3.0 pp. 23–26 | 11–12 | 5 | 17–18 |
 
-## Reading the figures
+### Reading the earlier figures
 
 **Package versions, page 6 [high].** The original chart first appears in the public history at 11.2.5, page 4. The redraw uses the four version labels from 11.11.0, page 5, including Fedora 44 at 1.14.0. The original Debian and Steam Deck rows recorded installation routes without version numbers. The 1.12.0 reference marks a Steam database-format fix from 2024. The later 1.15.1 and 1.15.2 release notes document fixes for Steam’s V42 database in November 2026. Check the version your package manager offers when installing. [Original plotted series](https://raw.githubusercontent.com/ryanmusante/vox-populi-linux-guide/58fe7ea51d996448b2c9b389d4126a8f0fbc54f7/vox-populi-cachyos.pdf#page=5) · [Maintainer’s explanation](https://github.com/Matoking/protontricks/issues/351) · [November changelog](https://github.com/Matoking/protontricks/blob/d55f5570fb9a6465a1e8e1d5dd1a6220cbacf976/CHANGELOG.md)
 

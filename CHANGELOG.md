@@ -2,18 +2,19 @@
 
 This changelog follows Keep a Changelog 1.1.0. Entries use the guide’s published edition names and revision numbers, newest first. Early entries summarize the ranges covered by the original notes. [Changelog format](https://keepachangelog.com/en/1.1.0/) · [Edition comparison](EDITION-COMPARISON.md)
 
-## Unreleased
-
 ## Illustrated Linux guide - 2026-12-12
 
 ### Added
 
 - A new illustrated cover, six linked subject groups, sources beside the instructions and a full-page video settings reference.
 - Current and prior download records for the two installation routes, with separate filenames, sizes and digests.
-- A companion editorial review, a line ledger, historical page and edition inventories, a reusable diagnostic and an editable print source.
+- Page 2 lists the five files in the guide archive. Page 15 points to the [component rules](README.md#component-rules) in the README. The read-only fish diagnostic is on page 24.
+- [Edition comparison](EDITION-COMPARISON.md) includes the page maps for the 26-page and 18-page editions. The README includes the typeface notices.
 
 ### Changed
 
+- Use [vox-populi-linux.pdf](vox-populi-linux.pdf) for the 25-page guide. The archive also contains [README.md](README.md), [EDITION-COMPARISON.md](EDITION-COMPARISON.md), [LICENSE](LICENSE) and this changelog.
+- The [verification command](README.md#verify-the-package) checks the four other files directly from the README.
 - Use VP 5.5.1 for a new campaign. Explain save compatibility separately for 5.4.x and 5.5.0.
 - Move backup guidance before the first change. Update game-folder discovery for the 5.5.1 installer.
 - Separate configuration, add-ons, pack building, rollback, removal, crash triage and reporting.
@@ -43,7 +44,7 @@ The illustrated field guide expands the 12-page Compact edition to 18 pages.
 - Restored the navy-and-gold cover, hex artwork, Poppins headings and Carlito body text.
 - Redrew the install sequence, folder tree, placement checks, component choices and save/reload test on pages 2, 5 and 7–9. Pages 12–13 and 15 show the multiplayer route, rollback and crash diagnosis.
 - Restored thirteen tables, including the DLC requirements, component choices, recovery operations and the eight-row campaign worksheet. The PDF embeds all ten vector figures and their fonts.
-- The **5 files** at the root of the illustrated ZIP are `vox-populi-cachyos.pdf`, `README.md`, `CHANGELOG.md`, `LICENSE`, and `EDITION-COMPARISON.md`.
+- The five files in the 6 December archive were `vox-populi-cachyos.pdf`, `README.md`, `CHANGELOG.md`, `LICENSE`, and `EDITION-COMPARISON.md`.
 
 ### Removed
 
