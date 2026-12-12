@@ -1,3 +1,11 @@
+# Edition comparison for 12 December 2026
+
+See [the 26-page edition map](audit/Revision-12.3.0.csv), [the four-page review](audit/Review.pdf), [page crosswalk](audit/Edition-crosswalk.csv) and [47-file inventory](audit/Historical-PDFs.csv). The available history contains 46 distinct earlier files plus the supplied illustrated guide. All 44 original file records matched their digests, lengths in pages and numbered figure counts.
+
+The remainder of this document is the comparison from 6 December. Its “Illustrated” page numbers refer to the supplied 18-page PDF. Use the crosswalk for the new edition.
+
+---
+
 # How the illustrated edition compares
 
 The 18-page edition brings back the navy-and-gold cover, Poppins headings and Carlito body text from Ryan Musante’s illustrated guide. The directory tree, setup choices, loading routes and package-version plot have been redrawn with text explanations. On page 12 the two loading routes show both where the files belong and which menu starts the game.

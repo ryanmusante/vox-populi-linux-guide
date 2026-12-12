@@ -4,6 +4,31 @@ This changelog follows Keep a Changelog 1.1.0. Entries use the guide’s publish
 
 ## Unreleased
 
+## Illustrated Linux guide - 2026-12-12
+
+### Added
+
+- A new illustrated cover, six linked subject groups, sources beside the instructions and a full-page video settings reference.
+- Current and prior download records for the two installation routes, with separate filenames, sizes and digests.
+- A companion editorial review, a line ledger, historical page and edition inventories, a reusable diagnostic and an editable print source.
+
+### Changed
+
+- Use VP 5.5.1 for a new campaign. Explain save compatibility separately for 5.4.x and 5.5.0.
+- Move backup guidance before the first change. Update game-folder discovery for the 5.5.1 installer.
+- Separate configuration, add-ons, pack building, rollback, removal, crash triage and reporting.
+- Restore the purpose of each INI file, eight historical add-on examples, map placement, per-player autosave advice and a limited manual removal fallback.
+
+### Fixed
+
+- Reinstall the matching release before restoring local edits. Protect saved modpacks and distinguish companion-mod options from direct XML edits.
+- Verify directory and file types for UI and wizard audio markers. Report a missing MODS path. Check profile tips separately.
+- Distinguish prebuilt and generated packs. Check both custom and default profile paths. Treat the Linux launcher as a separate installation method.
+- Restore distribution setup, optional Winetricks steps, all 23 block entries, eight add-on histories, crash workarounds and a complete video settings reference. Remove the blank worksheet.
+- Give all data cells both row and column header references. Add bookmarks for every numbered figure.
+- Replace the old navigation and counts. Entries below this one describe the packages released on their own dates.
+
+
 ## Illustrated field guide - 2026-12-06
 
 The illustrated field guide expands the 12-page Compact edition to 18 pages.
@@ -32,7 +57,7 @@ The illustrated field guide expands the 12-page Compact edition to 18 pages.
 - Added the launch route to the printable campaign record (page 18) and included credits and license notices for all embedded typefaces in the README.
 - Restored the archived Essential 13.0.0 entry and identified its relationship to the Compact edition.
 - Dated the historical Protontricks reference line and distinguished its original meaning from later Steam database fixes (page 6).
-- Updated the README and changelog to name all five packaged files. The README includes the upstream download checksums and a command that verifies the packaged PDF. [PDF verification](README.md#verify-the-pdf)
+- Updated the README and changelog to name all five packaged files. The README includes the upstream download checksums and a command that verifies the packaged PDF. [PDF verification](README.md#verify-the-package)
 
 <details>
 <summary>Release verification</summary>
