@@ -1,8 +1,35 @@
 # Edition comparison
 
-[Open the 25-page guide](vox-populi-linux.pdf) · [Archive contents](README.md#archive-contents) · [Changelog](CHANGELOG.md)
+[Open the 25-page guide](vox-populi-linux.pdf) · [Guide folder contents](README.md#guide-folder-contents) · [Changelog](CHANGELOG.md)
 
-The 12 December 2026 guide brings back distribution setup, graphics recovery, mod conflicts, add-on versions and crash workarounds. The earlier worksheet has been replaced by technical guidance. The archive contains one PDF. Earlier editions appear here as historical references.
+The 16 December 2026 guide keeps the 25-page layout and page numbers used on 12 and 15 December. It retains the first-run and rollback procedures for Vox Populi 5.5.1.
+
+## Changes since 12 December
+
+| Where | What to check now |
+|---|---|
+| Page 2 | Keep the five [guide files](README.md#guide-folder-contents) in the same folder. |
+| Pages 3–5 | The game and mod baseline stays the same. The [Ubuntu checks](README.md#before-running-the-windows-wizard) compare the Steam installer with its matching libraries. The native Protontricks packages in both Ubuntu releases predate the V42 fixes. Locate both folders and exit Steam before copying the profile. |
+| Page 5 | Protect the default Documents profile as well as the selected destination. Save any customized expansion package before the wizard replaces it. |
+| Page 7 | The native check now reports the version actually invoked. Compare it with the [two Steam V42 fixes](README.md#before-running-the-windows-wizard). The chart still records the 3 December versions. |
+| Page 17 | Include the Lua engine in the multiplayer check. Use the [pack notes](README.md#pack-notes) if the generated tree is incomplete. |
+| Pages 21 and 23 | Replace the v2.1.3 example with v2.1.7. Check the new archive digest even when the filename matches. For a launcher recipe, compare both the pack code and the LuaJIT build. |
+| Page 24 | Check the core DLL, game executable, profile configuration, mod descriptors and XML files as nonempty regular files. Check UI folders separately. Check readability, absent UI folders and scan errors. The diagnostic is also available as [copyable fish](README.md#inspect-a-regular-installation). |
+| Pages 22 and 25 | Check the Proton log directory and confirm that a custom compatibility directory already contains the game prefix. |
+| Earlier worksheets | The [campaign record](README.md#campaign-record) lists the evidence needed for installation, multiplayer, crash reporting and rollback. |
+
+## Public PDF history
+
+Git contains **40 distinct PDFs covering 682 pages** through [476533c](https://github.com/ryanmusante/vox-populi-linux-guide/commit/476533c68d3aae6b5a90faf573415fb0f2b22b6c). The earlier 47-file inventory below includes 38 of those PDFs plus nine separately recorded exports. Two subsequent 25-page files complete the Git set. The 15 and 16 December revisions fall outside both historical sets. The [README](README.md#verify-the-guide-files) gives the digest of the current 16 December PDF.
+
+**16 December verification.** All 40 linked PDFs matched the recorded SHA-256 values and page counts, totaling 682 pages. The nine additional exports have no linked public copies here. Their entries retain the earlier measurements.
+
+| Earlier file | Pages | SHA-256 |
+|---|---:|---|
+| [12 December, five-file layout](https://github.com/ryanmusante/vox-populi-linux-guide/blob/476533c68d3aae6b5a90faf573415fb0f2b22b6c/vox-populi-linux.pdf) | 25 | `19c3c6da77cb4704518f83994963e3e8935343836db2aafeb8cab520fccbfb43` |
+| [12 December, alternate filename](https://github.com/ryanmusante/vox-populi-linux-guide/blob/8e227e0db26a9a5d6688efaa9be9f8f580cdaecb/Vox-Populi-on-CachyOS.pdf) | 25 | `da645ae711bb773561a3465e1184691464ef1f12401f7a77e3581355910c75a1` |
+
+The alternate PDF referred to a separate CSV on page 15. The five-file edition moved the rules into the README and named the package files on page 2. Those are the only differences in the extracted page text. The current guide retains the [component tables](README.md#component-rules) and requires no CSV.
 
 ## Finding a procedure in the current guide
 
@@ -34,11 +61,11 @@ The maps below refer to PDF page numbers. Each row shows where to find a topic a
 | 19 | Removal and fallback | 10, 17–19, 23 | Identify added files at the point of use. Preserve mod data. Separate wizard, launcher and packed-game removal. |
 | 20 | Operation matrix and installation errors | 7, 18–20 | Distinguish game and prefix changes. Keep mount, parser, permissions and compatibility checks. Omit a dated Steam path anecdote. |
 | 21 | Symptom list | 8, 10–15, 17, 20–22 | Split installation, component, pack, graphics, early-exit and address-space checks. Reinstall without EUI for a controlled test. |
-| 22 | Alternative launcher and reports | 21–23 | Keep both v1.1.0 digests. Add v2.1.3, differing installed files, exact bug-form keys and a separate crash-class test. |
+| 22 | Alternative launcher and reports | 21–23 | Keep both v1.1.0 digests. Track the launcher update from v2.1.3 to v2.1.7, differing installed files, exact bug-form keys and a separate crash-class test. |
 | 23 | Report limits and path setup | 2, 6, 21–25 | Keep evidence limits, private-data review, prior turn and missing dump guidance. Combine path setup and the file scan. |
 | 24 | Fish checks and recovery | 3, 5–6, 18–19, 24 | Consolidate the checks into one block. Keep real file tests, drive mappings, rollback order and a digest for the chosen installer. |
-| 25 | Worksheet and terms | 3, 5, 11, 17–18, 21, 25 | Remove the blank worksheet. Keep campaign-specific information within backup, version, pack and reload instructions. Define terms at use. |
-| 26 | Evidence and source register | 2–25 | Move references beside the procedures. Keep a separate URL register, release asset checks, limitations and history in the audit. |
+| 25 | Worksheet and terms | 3, 5, 11, 17–18, 21, 25 | Keep the record in the README and use the backup, version, pack and reload instructions in the PDF. Define terms at use. |
+| 26 | Evidence and source register | 2–25 | Move references beside the procedures. See the README for release checks and this comparison for earlier page maps and digests. |
 
 </details>
 
@@ -68,14 +95,14 @@ The maps below refer to PDF page numbers. Each row shows where to find a topic a
 
 </details>
 
-## Editions reviewed
+## Inventory recorded on 12 December 2026
 
-The original comparison identified 44 distinct PDF files. The review for the current guide added the illustrated input and two other illustrated exports. Those 47 files span 817 pages. The three additional SHA-256 values below identify the earlier PDFs.
+The original comparison identified 44 distinct PDF files. The 12 December review added the illustrated input and two other illustrated exports. The original records count 817 pages across those 47 files. The three additional SHA-256 values below identify the earlier PDFs.
 
 | Earlier file | Pages | SHA-256 |
 | --- | --- | --- |
-| Illustrated alternate 0ee905 | 18 | `0ee905143e5d86803141968e434655e2eff14bcf978160bd2ca1cf54cea9d5a6` |
-| Illustrated input | 18 | `de4ada66416541c0c8f983e4c00b585577d14be6b9490a51e0d28566f6b02928` |
+| [Illustrated alternate 0ee905](https://github.com/ryanmusante/vox-populi-linux-guide/blob/30a876aa5fd6d3e9676ba67020a38e71a3d7b5b1/vox-populi-cachyos.pdf) | 18 | `0ee905143e5d86803141968e434655e2eff14bcf978160bd2ca1cf54cea9d5a6` |
+| [Illustrated input](https://github.com/ryanmusante/vox-populi-linux-guide/blob/8e227e0db26a9a5d6688efaa9be9f8f580cdaecb/vox-populi-cachyos.pdf) | 18 | `de4ada66416541c0c8f983e4c00b585577d14be6b9490a51e0d28566f6b02928` |
 | Illustrated alternate 0ff167 | 18 | `0ff1674ea47b6f5d6805a66a87b5dc1661a1152c01a97ab64ec178adce8913e8` |
 
 ---
