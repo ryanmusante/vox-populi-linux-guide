@@ -251,7 +251,6 @@ Expected output for an unchanged copy
 ~~~text
 vox-populi-linux.pdf: OK
 CHANGELOG.md: OK
-EDITION-COMPARISON.md: OK
 LICENSE: OK
 ~~~
 
