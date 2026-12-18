@@ -26,7 +26,6 @@ The guide comprises five files in the same folder. Keep them together when copyi
 | [vox-populi-linux.pdf](vox-populi-linux.pdf) | Illustrated setup, troubleshooting and recovery guide. Page 24 contains the read-only fish diagnostic. |
 | [README.md](README.md) | This file, including checksums, component rules and typeface notices. |
 | [CHANGELOG.md](CHANGELOG.md) | Changes in this release and earlier editions. |
-| [EDITION-COMPARISON.md](EDITION-COMPARISON.md) | Page maps for earlier editions and a historical PDF inventory. |
 | [LICENSE](LICENSE) | MIT license for the guide. |
 
 The game, VP installer, Linux launcher and add-ons are separate downloads. Use the release links in the PDF and check the digest for the exact file you download.
