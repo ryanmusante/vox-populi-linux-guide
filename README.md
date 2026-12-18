@@ -243,7 +243,6 @@ Open fish in the [guide folder](#guide-folder-contents) containing these five fi
 printf '%s\n' \
     '0034ef84780634685cfd8bfc7b3d46f2ff77c2d754dc159468a3d7b4e762d990  vox-populi-linux.pdf' \
     '240e3a70c21c5c02fbf6a4465adba45ad01dc6888c3ac9bb7b61f6694ba869ce  CHANGELOG.md' \
-    'f3cdd1edbc3b69cd879750aebde9f03cd5b0a3859eb6c9f1a412fdc1aff555a8  EDITION-COMPARISON.md' \
     '2e1e7c8ad19f6acb5fa4e539b07da85ca741c4c9ab90130277d1ad78bc71ee64  LICENSE' | sha256sum --check -
 ~~~
 
